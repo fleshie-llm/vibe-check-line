@@ -7,8 +7,8 @@ import sys
 import tempfile
 
 ENTRY_LINE = (
-    "Vibe check: it's 2 AM, the playlist is perfect, "
-    "the dog is asleep on my feet, and nobody needs anything from me until Tuesday."
+    "Vibe check: our codebase gives off group-project energy — "
+    "everybody graduated in 2019 and the code stayed behind to repeat the grade."
 )
 
 
